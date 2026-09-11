@@ -2,3 +2,5 @@
 
 .identity h2{font-size:clamp(26px,5vw,36px);overflow-wrap:anywhere;line-height:1.15}.chat-head b{overflow-wrap:anywhere;min-width:0}
 .quiet{display:inline-block;margin-top:10px;color:var(--muted);font-size:14px}.entry{text-align:left}.entry label{display:block;margin:18px 0 8px}.link-button{display:block;text-align:center;text-decoration:none;border-radius:12px;padding:13px;margin-top:20px}.check{display:flex!important;align-items:flex-start;gap:10px}.check input{width:20px;flex:none;margin-top:5px}.entry button{width:100%;margin-top:14px}textarea{width:100%;resize:vertical;color:inherit;background:#101014;border:1px solid var(--line);border-radius:12px;font:inherit;padding:12px;margin:8px 0 20px}.bubble small{display:block;font-size:11px;opacity:.65;margin-top:5px}.match{color:var(--accent)}#status:not(:empty){padding:12px;border:1px solid var(--line);border-radius:12px}nav button:disabled{opacity:.4;cursor:default}.details label{display:block}.details p{white-space:pre-wrap}
+
+.bubble.system{align-self:center;max-width:100%;background:#23271b;color:#e6ffb0;border:1px solid #48552a}.bubble.system strong{display:block;font-size:12px;margin-bottom:8px}

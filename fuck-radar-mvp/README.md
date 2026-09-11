@@ -22,3 +22,6 @@ Set `INVITE_LENA_HASH` and `INVITE_DENYS_HASH` as server secrets containing the 
 Before sharing, send each invite only to its intended participant. A link holder can bind the unclaimed profile to their ChatGPT account; identity is not independently verified. Adult confirmation is self-declared. Recovery/reassignment needs an explicitly authorized database operation and is outside this two-person MVP.
 
 Tests run the actual API with SQLite and two distinct authenticated user identities. They cover invitation reuse, adulthood, CSRF, unauthorized requests, ownership, mutual likes, chat persistence, idempotency, validation, rate limiting, blocking and revocation. Real-device ChatGPT sign-in must be completed by participants.
+
+## Automatic welcome
+As requested by the owner, activation of both profiles creates mutual likes and one clearly labelled system welcome message. The operation is transactional and idempotent. Existing blocks are respected. Later withdrawn likes are never recreated. The reserved non-UUID client ID identifies the system event; API responses attribute it to `system`, and client message validation prevents spoofing it. The first view opens the chat when matched.
