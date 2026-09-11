@@ -1,5 +1,5 @@
 'use strict';
-const profiles=[{name:'Мія',age:28,img:'assets/profile-1.jpeg',bio:'Хімія важливіша за ідеальні слова. Спочатку знайомство, далі — за взаємним бажанням.'},{name:'Макс',age:31,img:'assets/profile-2.jpeg',bio:'За відкриту розмову про бажання та повагу до особистих меж. Подивимось, чи є іскра.'}];
+const profiles=[{name:'Lena Golubitskaya',age:28,img:'assets/profile-1.jpeg',bio:'Хімія важливіша за ідеальні слова. Спочатку знайомство, далі — за взаємним бажанням.'},{name:'Denys Lapin',age:31,img:'assets/profile-2.jpeg',bio:'За відкриту розмову про бажання та повагу до особистих меж. Подивимось, чи є іскра.'}];
 const $=s=>document.querySelector(s),key='fuck-radar-v1';let s={account:0,likes:[false,false],blocked:false,skipped:[false,false],messages:[]},tab='radar',filter='all';
 try{const v=JSON.parse(localStorage.getItem(key));if(v&&[0,1].includes(v.account)&&typeof v.blocked==='boolean'&&['likes','skipped'].every(k=>Array.isArray(v[k])&&v[k].length===2&&v[k].every(b=>typeof b==='boolean'))&&Array.isArray(v.messages))s={...v,messages:v.messages.filter(m=>m&&[0,1].includes(m.from)&&typeof m.text==='string')};}catch{}
 function save(){try{localStorage.setItem(key,JSON.stringify(s))}catch{$('#status').textContent='Зміни діють лише до перезавантаження.'}}
