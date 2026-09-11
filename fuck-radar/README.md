@@ -1,5 +1,7 @@
 # Fuck Radar — demo
 
+Публічне демо: https://fuck-radar-demo.sn9ynhtcbc.chatgpt.site
+
 Окремий статичний прототип у гілці `demo/fuck-radar`. Вхід: `fuck-radar/index.html`.
 Запуск з кореня репозиторію: `python3 -m http.server 8080`, адреса http://localhost:8080/fuck-radar/ . Також можна відкрити HTML напряму.
 
