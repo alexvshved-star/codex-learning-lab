@@ -18,3 +18,11 @@ wave-shooter. Trilingual (RU / UK / EN), vanilla HTML/CSS/JS, no dependencies.
 RU / UK / EN switch in the header (resets to the intro in that language).
 
 Single file — `index.html`. All text and graphics are original.
+
+## Visuals
+Glowing vector radar (phosphor sweep, bearing ring, star parallax), glass scope
+with scanlines and vignette, animated equalizer, ship with engine plume and
+shield, plasma shots, explosions with sparks/shockwaves, screen shake, wave
+banners and a staged GAME OVER. Gameplay runs on a fixed 60 Hz step so it feels
+the same on 60 Hz and 120 Hz screens. Effects are lighter under
+`prefers-reduced-motion`.
