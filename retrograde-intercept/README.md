@@ -26,3 +26,13 @@ shield, plasma shots, explosions with sparks/shockwaves, screen shake, wave
 banners and a staged GAME OVER. Gameplay runs on a fixed 60 Hz step so it feels
 the same on 60 Hz and 120 Hz screens. Effects are lighter under
 `prefers-reduced-motion`.
+
+### Real-time 3D
+On devices with WebGL2 the scene is rendered in 3D with Three.js (r160, loaded
+from jsDelivr): a modelled fighter and ☿ objects with PBR materials, a sun
+light with soft shadows, an environment map, a procedural nebula, depth-layered
+stars and a cratered Mercury. Post-processing adds bloom, ACES tone mapping,
+chromatic aberration, vignette and light grain. Explosions use fire, smoke,
+sparks, rock debris and shock rings. Quality steps down automatically if the
+frame rate drops. The radar HUD, texts and rules are unchanged, and the game
+falls back to the 2D renderer if WebGL2 or the module is unavailable.
